@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco das Cavernas | Explorando a Pré-História</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header role="banner">
+        <nav class="container nav-wrapper" aria-label="Menu Principal">
+            <div class="logo">EcoDasCavernas</div>
+            <div class="a11y-controls">
+                <button id="toggle-contrast" aria-label="Alternar Alto Contraste">🌓</button>
+                <button id="font-decrease" aria-label="Diminuir Fonte">A-</button>
+                <button id="font-increase" aria-label="Aumentar Fonte">A+</button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero scroll-reveal" aria-labelledby="hero-title">
+            <div class="container">
+                <h1 id="hero-title">O Amanhecer da Humanidade</h1>
+                <p>Uma jornada imersiva pelos períodos que moldaram nossa espécie.</p>
+            </div>
+        </section>
+
+        <section id="periodos" class="container scroll-reveal" aria-labelledby="periodos-title">
+            <h2 id="periodos-title">Grandes Eras</h2>
+            <div id="grid-periodos" class="grid-layout" role="region" aria-live="polite">
+                </div>
+        </section>
+
+        <section class="carousel-section scroll-reveal" aria-label="Carrossel de Ferramentas">
+            <div class="container">
+                <h2>Tecnologia Ancestral</h2>
+                <div class="carousel" role="group" aria-roledescription="carousel">
+                    <div id="carousel-track" class="carousel-track">
+                        </div>
+                    <div class="carousel-btns">
+                        <button id="prev" aria-label="Slide Anterior">❮</button>
+                        <button id="next" aria-label="Próximo Slide">❯</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="duvidas" class="container scroll-reveal">
+            <h2>Curiosidades</h2>
+            <div id="accordion-container">
+                </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2024 Eco das Cavernas - Educacional e Acessível.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
