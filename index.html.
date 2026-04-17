@@ -1,0 +1,25 @@
+<section id="multimidia" class="container scroll-reveal" aria-labelledby="media-title">
+    <h2 id="media-title">Galeria Imersiva</h2>
+    <div id="media-grid" class="grid-layout">
+        </div>
+</section>
+
+<section id="interacao" class="container scroll-reveal">
+    <div class="card quiz-container">
+        <h2>Desafio Ancestral: Você sobreviveria?</h2>
+        <div id="quiz-content">
+            <p id="quiz-question">Carregando pergunta...</p>
+            <div id="quiz-options" class="grid-layout"></div>
+            <p id="quiz-feedback" aria-live="polite"></p>
+        </div>
+    </div>
+</section>
+
+<section id="game-section" class="container scroll-reveal">
+    <h2>Deixe sua marca na caverna</h2>
+    <p>Use o mouse ou o toque para desenhar como nossos ancestrais.</p>
+    <canvas id="cave-canvas" width="600" height="400" aria-label="Área de desenho interativa"></canvas>
+    <div class="controls">
+        <button id="clear-canvas">Limpar Parede</button>
+    </div>
+</section>
